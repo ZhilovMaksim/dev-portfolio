@@ -141,7 +141,7 @@ export default function Home() {
               <div className="mx-auto mb-4 p-3 bg-green-50 rounded-full w-12 h-12 flex items-center justify-center group-hover:bg-green-100 transition">
                 <BarChart3 className="w-6 h-6 text-green-600" />
               </div>
-              <h3 className="text-xl font-semibold mb-3 text-gray-800">Сайт окупается за 2-4 месяца</h3>
+              <h3 className="text-xl font-semibold mb-3 text-gray-800">Сайт окупается за 1-2 месяца</h3>
               <p className="text-gray-600 mb-4 leading-relaxed">
                 Клиенты находят вас в Google бесплатно: +500-2000 человек в месяц. Покупают чаще — 5-15% (вместо 1-2% в сторис). Плюс оплата онлайн, напоминания о корзине.
               </p>
